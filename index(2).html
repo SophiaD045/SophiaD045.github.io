@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sophia Dadardoust – Portfolio</title>
+<meta name="description" content="Computer science and ancient history student in Auckland. Frontend developer and designer.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF0F5; --card:#FFFFFF; --ink:#4B2E3D; --muted:#7A5A6D; --line:#F7CDDC;
+  --lapis:#C2477B; --gold:#8E6BC0; --chip:#FFDDE9; --soft:#F9BFD3; --shadow:#F7CDDC;
+  --display:"Fraunces", Georgia, "Times New Roman", serif;
+  --body:"Quicksand", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#2B1824; --card:#3A2230; --ink:#FFEAF1; --muted:#D9B3C4; --line:#5C3A4D;
+    --lapis:#FF9EC0; --gold:#CDB4F2; --chip:#4D2D3E; --soft:#7A4660; --shadow:#1F1019; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#2B1824; --card:#3A2230; --ink:#FFEAF1; --muted:#D9B3C4; --line:#5C3A4D;
+  --lapis:#FF9EC0; --gold:#CDB4F2; --chip:#4D2D3E; --soft:#7A4660; --shadow:#1F1019; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background-color:var(--bg);
+  background-image:radial-gradient(circle,var(--line) 1.6px,transparent 1.8px);background-size:28px 28px;
+  color:var(--ink);font-family:var(--body);font-size:1.0625rem;font-weight:500;line-height:1.65}
+a{color:var(--lapis);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:999px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.1;margin:0}
+
+/* nav */
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:16px;flex-wrap:wrap}
+nav .links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+nav a{color:var(--ink);text-decoration:none;font-weight:700}
+nav a:hover{color:var(--lapis);text-decoration:underline wavy;text-decoration-thickness:1.5px}
+nav .logo{background:var(--lapis);color:var(--bg);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:700}
+nav .logo:hover{text-decoration:none;color:var(--bg);filter:brightness(1.08)}
+#theme{background:var(--card);border:2px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 16px;font:inherit;font-weight:700;font-size:.9rem;cursor:pointer}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 150px;gap:48px;padding:48px 0 72px;align-items:stretch;position:relative}
+.hero h1{font-size:clamp(3rem,9vw,6.2rem);font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.hero .role{font-family:var(--display);font-size:clamp(1.25rem,2.6vw,1.7rem);margin:18px 0 0;color:var(--lapis);font-weight:400;font-style:italic}
+.hero p.lead{max-width:54ch;margin:18px 0 28px;color:var(--muted);font-size:1.15rem}
+.spark{position:absolute;color:var(--gold);font-size:1.6rem;pointer-events:none}
+.spark.a{top:6px;right:34%}
+.spark.b{top:46%;right:22%;font-size:1.1rem;color:var(--lapis)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--lapis);transition:transform .15s}
+.btn.primary{background:var(--lapis);color:var(--bg)}
+.btn.ghost{color:var(--lapis);background:var(--card)}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+/* the bold moment: a soft pastel column with a bow-pink capital */
+.column{position:relative;border-radius:80px 80px 0 0;min-height:340px;margin-top:34px;
+  background:
+    linear-gradient(transparent 55%, var(--bg) 100%),
+    repeating-linear-gradient(90deg,var(--soft) 0 10px,var(--card) 10px 22px);
+  border:2px solid var(--line);border-bottom:0}
+.column::before{content:"";position:absolute;left:-14px;right:-14px;top:-26px;height:34px;background:var(--lapis);border-radius:999px}
+.column::after{content:"♡";position:absolute;left:50%;top:-22px;transform:translateX(-50%);color:var(--bg);font-size:1.4rem;line-height:26px}
+
+section{padding:56px 0;border-top:2px dashed var(--line)}
+section>.wrap>h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:10px}
+section>.wrap>h2::before{content:"✿";color:var(--lapis);margin-right:12px;font-size:.7em;vertical-align:.12em}
+.sub{color:var(--muted);margin:0 0 32px;max-width:62ch}
+
+/* about */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+.about p{margin:0 0 16px;max-width:62ch}
+.facts{list-style:none;margin:0;padding:8px 24px;background:var(--card);border:2px solid var(--line);border-radius:24px;box-shadow:6px 6px 0 var(--shadow)}
+.facts li{padding:14px 0;border-bottom:2px dotted var(--line)}
+.facts li:last-child{border-bottom:0}
+.facts b{display:block;font-family:var(--display);font-weight:600;font-size:1.05rem}
+.facts span{color:var(--muted);font-size:.97rem}
+
+/* project cards */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
+.filters button{border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;font-size:.92rem;padding:5px 16px;border-radius:999px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--lapis);border-color:var(--lapis);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.proj{background:var(--card);border:2px solid var(--line);border-radius:24px;box-shadow:6px 6px 0 var(--shadow);padding:22px 24px;display:flex;flex-direction:column;gap:10px;transition:transform .15s}
+.proj:hover{transform:translate(-2px,-2px)}
+.proj.featured{border-color:var(--lapis)}
+.proj.featured h3::after{content:" ♡";color:var(--lapis)}
+.proj h3{font-size:1.3rem;overflow-wrap:anywhere}
+.proj p{margin:0;color:var(--muted);font-size:.98rem;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.88rem;color:var(--muted);font-weight:600}
+.meta .lang::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--lapis);margin-right:6px}
+.topics{display:flex;flex-wrap:wrap;gap:6px}
+.topics span{background:var(--chip);color:var(--ink);border-radius:999px;padding:2px 12px;font-size:.8rem;font-weight:600}
+.proj .actions{display:flex;gap:16px;font-weight:700;font-size:.95rem}
+.note{padding:16px 20px;border:2px dashed var(--lapis);border-radius:20px;background:var(--card);color:var(--muted);margin-bottom:24px;font-size:.95rem}
+.status{color:var(--muted)}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;border-left:3px dotted var(--soft)}
+.tl li{padding:0 0 28px 28px;position:relative}
+.tl li::before{content:"♡";position:absolute;left:-12px;top:0;width:22px;height:22px;border-radius:50%;background:var(--bg);color:var(--lapis);font-size:1.15rem;line-height:22px;text-align:center}
+.tl h3{font-size:1.25rem}
+.tl .when{color:var(--gold);font-weight:700;font-size:.92rem;margin:2px 0 6px}
+.tl p{margin:0;max-width:62ch}
+
+footer{border-top:2px dashed var(--line);padding:40px 0 56px;color:var(--muted)}
+footer .links{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:12px;font-weight:700}
+
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding:32px 0 48px}
+  .column{display:none}
+  .spark{display:none}
+  .about{grid-template-columns:1fr;gap:28px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="logo" href="#top" aria-label="Back to top">SD</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Switch colour theme">Theme</button>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <span class="spark a" aria-hidden="true">✦</span><span class="spark b" aria-hidden="true">✦</span>
+    <div>
+      <h1>Sophia Dadardoust</h1>
+      <p class="role">Frontend developer and designer in Auckland</p>
+      <p class="lead">I’m finishing a conjoint degree in computer science and ancient history. I build web interfaces, design them in Figma, and love projects where pretty and practical go together.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn ghost" id="ghLink" href="https://github.com/" rel="noopener">GitHub profile</a>
+      </div>
+    </div>
+    <div class="column" aria-hidden="true"></div>
+  </header>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <div class="about">
+      <div>
+        <p>I study a BSc in Computer Science and a BA in Latin and Ancient Histories at the University of Auckland. Programming and history look different, but both come down to reading carefully and explaining clearly.</p>
+        <p>I’ve won and placed at hackathons as a designer and frontend developer, completed a web development internship, and tutored maths and English for two years. That teaching background shapes how I write documentation and plan interfaces.</p>
+      </div>
+      <ul class="facts">
+        <li><b>Languages</b><span>Python, Java, C, TypeScript, HTML and CSS</span></li>
+        <li><b>Frameworks and tools</b><span>Django, Figma, Blender</span></li>
+        <li><b>Based in</b><span>Auckland, New Zealand</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Pulled live from my GitHub account, newest activity first. Starred picks appear at the top.</p>
+    <div id="note"></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by language"></div>
+    <div class="grid" id="grid" aria-live="polite"><p class="status">Loading projects…</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">Hackathons, work and teaching.</p>
+    <ul class="tl">
+      <li>
+        <h3>1st place, DEVs × UOACS Hackathon</h3>
+        <div class="when">Lead designer</div>
+        <p>Led the visual design of the winning project and handed it to developers as build-ready Figma screens.</p>
+      </li>
+      <li>
+        <h3>Runner-up, NZ Web3 Hackathon</h3>
+        <div class="when">Frontend developer</div>
+        <p>Built the frontend of a team project in a weekend.</p>
+      </li>
+      <li>
+        <h3>Web design and development intern, Risos Enterprises</h3>
+        <div class="when">Django, HTML, CSS</div>
+        <p>Worked on a Django web application and its page layouts.</p>
+      </li>
+      <li>
+        <h3>Maths and English tutor, Cluey Learning</h3>
+        <div class="when">2 years</div>
+        <p>Taught students from ages 5 to 18, adjusting explanations to each learner.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="sub">Open to junior developer, IT and design roles. The best way to reach me is email.</p>
+    <div class="btns"><a class="btn primary" id="mailLink" href="mailto:">Email me</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a id="ghFoot" href="https://github.com/" rel="noopener">GitHub</a>
+      <a id="liFoot" href="https://www.linkedin.com/" rel="noopener">LinkedIn</a>
+    </div>
+    <div>© <span id="yr"></span> Sophia Dadardoust. Made with ♡ in Auckland.</div>
+  </div>
+</footer>
+
+<script>
+/* ============ EDIT THESE ============ */
+const CONFIG = {
+  githubUsername: "YOUR-GITHUB-USERNAME",   // e.g. "sophiad"
+  email: "you@example.com",
+  linkedin: "https://www.linkedin.com/in/your-profile",
+  featured: [],          // repo names to pin first, e.g. ["my-hackathon-app", "portfolio"]
+  exclude: [],           // repo names to hide, e.g. ["dotfiles", "sophiad.github.io"]
+  maxProjects: 12,
+  // Optional extra text per repo. Overrides the GitHub description.
+  overrides: {
+    // "my-hackathon-app": { description: "Winning hackathon project: ...", demo: "https://..." }
+  }
+};
+/* ==================================== */
+
+const $ = (id) => document.getElementById(id);
+const placeholder = CONFIG.githubUsername === "YOUR-GITHUB-USERNAME";
+const profileUrl = "https://github.com/" + (placeholder ? "" : encodeURIComponent(CONFIG.githubUsername));
+
+$("ghLink").href = profileUrl;
+$("ghFoot").href = profileUrl;
+$("liFoot").href = CONFIG.linkedin;
+$("mailLink").href = "mailto:" + CONFIG.email;
+$("yr").textContent = new Date().getFullYear();
+
+/* theme toggle (remembered where storage is allowed) */
+const root = document.documentElement;
+try { const t = localStorage.getItem("theme"); if (t) root.setAttribute("data-theme", t); } catch (e) {}
+$("theme").addEventListener("click", () => {
+  const isDark = root.getAttribute("data-theme") === "dark" ||
+    (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+  const next = isDark ? "light" : "dark";
+  root.setAttribute("data-theme", next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+});
+
+/* sample data shown until a username is set */
+const SAMPLE = [
+  { name: "sample-hackathon-app", description: "Sample entry. Your real repositories replace these once you set your GitHub username.", language: "TypeScript", stargazers_count: 4, updated_at: new Date().toISOString(), html_url: "#", homepage: "", topics: ["react", "hackathon"] },
+  { name: "sample-django-site", description: "Sample entry. Descriptions come from each repository’s About box on GitHub.", language: "Python", stargazers_count: 1, updated_at: new Date(Date.now() - 6e9).toISOString(), html_url: "#", homepage: "", topics: ["django", "web"] },
+  { name: "sample-c-project", description: "Sample entry. Languages and topics also come from GitHub.", language: "C", stargazers_count: 0, updated_at: new Date(Date.now() - 2e10).toISOString(), html_url: "#", homepage: "", topics: ["university"] }
+];
+
+let repos = [];
+let activeLang = "All";
+
+function fmtDate(iso){
+  return new Date(iso).toLocaleDateString("en-NZ", { month: "short", year: "numeric" });
+}
+
+function el(tag, cls, text){
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+}
+
+function render(){
+  const grid = $("grid");
+  grid.replaceChildren();
+  const list = repos.filter(r => activeLang === "All" || r.language === activeLang);
+  if (!list.length){ grid.append(el("p", "status", "No projects match this filter.")); return; }
+  list.forEach(r => {
+    const o = CONFIG.overrides[r.name] || {};
+    const card = el("article", "proj" + (CONFIG.featured.includes(r.name) ? " featured" : ""));
+    card.append(el("h3", null, r.name.replace(/[-_]/g, " ")));
+    card.append(el("p", null, o.description || r.description || "No description yet. Add one in the repository’s About box on GitHub."));
+    if (r.topics && r.topics.length){
+      const t = el("div", "topics");
+      r.topics.slice(0, 5).forEach(x => t.append(el("span", null, x)));
+      card.append(t);
+    }
+    const meta = el("div", "meta");
+    if (r.language) meta.append(el("span", "lang", r.language));
+    if (r.stargazers_count) meta.append(el("span", null, "★ " + r.stargazers_count));
+    meta.append(el("span", null, "Updated " + fmtDate(r.updated_at)));
+    card.append(meta);
+    const act = el("div", "actions");
+    const code = el("a", null, "Code"); code.href = r.html_url; code.rel = "noopener";
+    act.append(code);
+    const demoUrl = o.demo || r.homepage;
+    if (demoUrl && /^https?:\/\//.test(demoUrl)){
+      const d = el("a", null, "Live demo"); d.href = demoUrl; d.rel = "noopener";
+      act.append(d);
+    }
+    card.append(act);
+    grid.append(card);
+  });
+}
+
+function renderFilters(){
+  const box = $("filters");
+  box.replaceChildren();
+  const langs = ["All", ...new Set(repos.map(r => r.language).filter(Boolean))];
+  if (langs.length < 3){ return; }
+  langs.forEach(l => {
+    const b = el("button", null, l);
+    b.type = "button";
+    b.setAttribute("aria-pressed", String(l === activeLang));
+    b.addEventListener("click", () => { activeLang = l; renderFilters(); render(); });
+    box.append(b);
+  });
+}
+
+function sortRepos(list){
+  const rank = (r) => { const i = CONFIG.featured.indexOf(r.name); return i === -1 ? 999 : i; };
+  return list.sort((a, b) => rank(a) - rank(b) || new Date(b.updated_at) - new Date(a.updated_at));
+}
+
+async function load(){
+  if (placeholder){
+    repos = SAMPLE;
+    $("note").append(el("div", "note", "These are sample projects. Open index.html in a text editor, set githubUsername near the bottom, and your real repositories will load here."));
+    renderFilters(); render(); return;
+  }
+  try {
+    const res = await fetch("https://api.github.com/users/" + encodeURIComponent(CONFIG.githubUsername) + "/repos?per_page=100&sort=updated", { headers: { Accept: "application/vnd.github+json" } });
+    if (res.status === 404) throw new Error("No GitHub user called “" + CONFIG.githubUsername + "”. Check the spelling of githubUsername.");
+    if (res.status === 403) throw new Error("GitHub’s rate limit was reached. Try again in a few minutes.");
+    if (!res.ok) throw new Error("GitHub returned an error (" + res.status + ").");
+    const data = await res.json();
+    repos = sortRepos(data.filter(r => !r.fork && !r.archived && !CONFIG.exclude.includes(r.name))).slice(0, CONFIG.maxProjects);
+    if (!repos.length){ $("grid").replaceChildren(el("p", "status", "No public, non-forked repositories found yet.")); return; }
+    renderFilters(); render();
+  } catch (err) {
+    const msg = err instanceof TypeError ? "Couldn’t reach GitHub. Check your internet connection." : err.message;
+    $("grid").replaceChildren(el("p", "status", msg));
+    const a = el("a", null, "View my projects on GitHub"); a.href = profileUrl; a.rel = "noopener";
+    $("grid").append(el("p")); $("grid").lastChild.append(a);
+  }
+}
+load();
+</script>
+</body>
+</html>
